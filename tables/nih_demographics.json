@@ -1,0 +1,62 @@
+{
+ "train": {
+  "images": 41469,
+  "patients": 11587,
+  "age_median": 50.0,
+  "age_q1": 35.0,
+  "age_q3": 59.0,
+  "Patient Gender": {
+   "M": 23310,
+   "F": 18159
+  },
+  "View Position": {
+   "PA": 25161,
+   "AP": 16308
+  }
+ },
+ "val": {
+  "images": 6336,
+  "patients": 1655,
+  "age_median": 47.0,
+  "age_q1": 35.0,
+  "age_q3": 58.0,
+  "Patient Gender": {
+   "M": 3702,
+   "F": 2634
+  },
+  "View Position": {
+   "PA": 3690,
+   "AP": 2646
+  }
+ },
+ "cal": {
+  "images": 5920,
+  "patients": 1655,
+  "age_median": 49.0,
+  "age_q1": 35.0,
+  "age_q3": 59.0,
+  "Patient Gender": {
+   "M": 3500,
+   "F": 2420
+  },
+  "View Position": {
+   "PA": 3463,
+   "AP": 2457
+  }
+ },
+ "test": {
+  "images": 6280,
+  "patients": 1656,
+  "age_median": 47.0,
+  "age_q1": 33.0,
+  "age_q3": 59.0,
+  "Patient Gender": {
+   "M": 3553,
+   "F": 2727
+  },
+  "View Position": {
+   "PA": 3668,
+   "AP": 2612
+  }
+ }
+}
